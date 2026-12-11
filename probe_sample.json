@@ -1,0 +1,14 @@
+{
+ "http": {
+  "trending_pools": 200,
+  "new_pools": 200,
+  "ohlcv_hour": 200,
+  "coins_markets": 200
+ },
+ "top_pool": {
+  "name": "TWO / SOL",
+  "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+  "volume_h24_usd": "3142976.70164934",
+  "reserve_usd": "67543.3943"
+ }
+}
