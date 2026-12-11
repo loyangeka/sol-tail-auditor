@@ -1,0 +1,13 @@
+{
+  "report_sha256": "eca3b0f50abb17c13fa3144dd4564a42955b315bf8018f732a59a616d34cde9b",
+  "files": {
+    "run_auditor.py": "2920420af1819bb64af671119db1039063fc2a3e2c1f5f66f46446230baf790a",
+    "auditor/coingecko_client.py": "e2b3915e91da1e60da10c3b3cbad3f3eb7b9917dc68f8ab170b7b71d88a9d446",
+    "auditor/metrics.py": "72d889507ba81ba3030061c408a692f88c1dd8a198bb28852a02199a29188f9d",
+    "auditor/rpc_verify.py": "3f3a5617496a78c9782017fc85df99690244c631a41ce1d693052ea7f0b178ca",
+    "snapshots/snapshot-2026-12-11T094315Z.json": "2c0dbaed49c2f6c135743914b42a74741e8c95999834afde5fcfa9f40828389a",
+    "output/audit_report.json": "31090468f1fd5b2eb719f6bfc3dc13e336780d243a84c9687e67ccdd59e2a91c",
+    "output/AUDIT_SUMMARY.md": "06178f0f46978c46ae41488097e7d134ffc14d163d74afb0da48fbfc826ba0a0",
+    "output/dashboard.html": "9eac306772a899a48589d448f46de864cd1d5d4e1c48eea1e5d801da3eb2c032"
+  }
+}
