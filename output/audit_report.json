@@ -1,0 +1,368 @@
+{
+ "fetched_at_utc": "2026-12-11T09:43:15Z",
+ "snapshot_sha256": "f1e002225e9788b6580ea41f3023fc0dc68a9310a6f12a4e700a3e23087dec16",
+ "source": "CoinGecko Analyst API (onchain trending/new pools, ohlcv/hour, coins/markets)",
+ "pools": [
+  {
+   "name": "WETH / SOL",
+   "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+   "volume_h24_usd": 5627061.01,
+   "reserve_usd": 3465139.88,
+   "vlr_24h": 1.624,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 34651.4,
+   "est_slippage_pct": {
+    "500": 0.029,
+    "2500": 0.144,
+    "10000": 0.574
+   },
+   "wick_trap_index": 0.354,
+   "volume_consistency": 0.7319,
+   "hourly_volatility": 0.0051,
+   "survival_score": 81.2,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "CASH / USDC",
+   "address": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+   "volume_h24_usd": 3691707.26,
+   "reserve_usd": 2672661.64,
+   "vlr_24h": 1.381,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 26726.62,
+   "est_slippage_pct": {
+    "500": 0.037,
+    "2500": 0.187,
+    "10000": 0.743
+   },
+   "wick_trap_index": 0.338,
+   "volume_consistency": 0.6873,
+   "hourly_volatility": 0.0024,
+   "survival_score": 80.8,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "CATE / SOL",
+   "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "volume_h24_usd": 436318.89,
+   "reserve_usd": 1191666.27,
+   "vlr_24h": 0.366,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 11916.66,
+   "est_slippage_pct": {
+    "500": 0.084,
+    "2500": 0.418,
+    "10000": 1.651
+   },
+   "wick_trap_index": 0.314,
+   "volume_consistency": 0.8862,
+   "hourly_volatility": 0.0157,
+   "survival_score": 75.8,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "CLAUDIA / SOL",
+   "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "volume_h24_usd": 823377.85,
+   "reserve_usd": 471910.78,
+   "vlr_24h": 1.745,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 4719.11,
+   "est_slippage_pct": {
+    "500": 0.211,
+    "2500": 1.048,
+    "10000": 4.066
+   },
+   "wick_trap_index": 0.2197,
+   "volume_consistency": 0.9262,
+   "hourly_volatility": 0.0416,
+   "survival_score": 75.3,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "USELESS / SOL",
+   "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "volume_h24_usd": 312637.52,
+   "reserve_usd": 2140744.09,
+   "vlr_24h": 0.146,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 21407.44,
+   "est_slippage_pct": {
+    "500": 0.047,
+    "2500": 0.233,
+    "10000": 0.926
+   },
+   "wick_trap_index": 0.2257,
+   "volume_consistency": 0.7326,
+   "hourly_volatility": 0.0089,
+   "survival_score": 73.6,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "STONK / SOL",
+   "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+   "volume_h24_usd": 1307573.13,
+   "reserve_usd": 899734.32,
+   "vlr_24h": 1.453,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 8997.34,
+   "est_slippage_pct": {
+    "500": 0.111,
+    "2500": 0.553,
+    "10000": 2.175
+   },
+   "wick_trap_index": 0.3022,
+   "volume_consistency": 0.5653,
+   "hourly_volatility": 0.0176,
+   "survival_score": 73.5,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "TripleT / SOL",
+   "address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+   "volume_h24_usd": 224372.99,
+   "reserve_usd": 256149.35,
+   "vlr_24h": 0.876,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 2561.49,
+   "est_slippage_pct": {
+    "500": 0.389,
+    "2500": 1.915,
+    "10000": 7.242
+   },
+   "wick_trap_index": 0.2369,
+   "volume_consistency": 0.6488,
+   "hourly_volatility": 0.0381,
+   "survival_score": 70.6,
+   "label": "SAFE_DEPTH",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "FUNNY / SOL",
+   "address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+   "volume_h24_usd": 79708.54,
+   "reserve_usd": 41843.01,
+   "vlr_24h": 1.905,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 418.43,
+   "est_slippage_pct": {
+    "500": 2.334,
+    "2500": 10.674,
+    "10000": 32.34
+   },
+   "wick_trap_index": 0.2102,
+   "volume_consistency": 0.5773,
+   "hourly_volatility": 0.0835,
+   "survival_score": 55.8,
+   "label": "THIN_ALPHA",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "PINO / SOL",
+   "address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+   "volume_h24_usd": 313391.08,
+   "reserve_usd": 80415.93,
+   "vlr_24h": 3.897,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 804.16,
+   "est_slippage_pct": {
+    "500": 1.228,
+    "2500": 5.854,
+    "10000": 19.917
+   },
+   "wick_trap_index": 0.2858,
+   "volume_consistency": 0.9379,
+   "hourly_volatility": 0.0766,
+   "survival_score": 53.9,
+   "label": "THIN_ALPHA",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "ETCHY / SOL",
+   "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+   "volume_h24_usd": 1098788.7,
+   "reserve_usd": 203263.4,
+   "vlr_24h": 5.406,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 2032.63,
+   "est_slippage_pct": {
+    "500": 0.49,
+    "2500": 2.401,
+    "10000": 8.958
+   },
+   "wick_trap_index": 0.3074,
+   "volume_consistency": 0.8981,
+   "hourly_volatility": 0.0778,
+   "survival_score": 52.7,
+   "label": "THIN_ALPHA",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "LDR / SOL",
+   "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+   "volume_h24_usd": 204372.36,
+   "reserve_usd": 25328.5,
+   "vlr_24h": 8.069,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 253.29,
+   "est_slippage_pct": {
+    "500": 3.798,
+    "2500": 16.486,
+    "10000": 44.122
+   },
+   "wick_trap_index": 0.2817,
+   "volume_consistency": 0.8365,
+   "hourly_volatility": 0.1568,
+   "survival_score": 32.7,
+   "label": "THIN_ALPHA",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "Punch / SOL",
+   "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "volume_h24_usd": 6973546.11,
+   "reserve_usd": 523036.96,
+   "vlr_24h": 13.333,
+   "wash_alert": false,
+   "max_safe_clip_2pct_usd": 5230.37,
+   "est_slippage_pct": {
+    "500": 0.191,
+    "2500": 0.947,
+    "10000": 3.683
+   },
+   "wick_trap_index": 0.2443,
+   "volume_consistency": 0.1368,
+   "hourly_volatility": 0.4447,
+   "survival_score": 30.7,
+   "label": "THIN_ALPHA",
+   "rpc_status": "RPC_VERIFIED"
+  },
+  {
+   "name": "TWO / SOL",
+   "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "volume_h24_usd": 3124440.91,
+   "reserve_usd": 68390.46,
+   "vlr_24h": 45.685,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 683.9,
+   "est_slippage_pct": {
+    "500": 1.441,
+    "2500": 6.813,
+    "10000": 22.627
+   },
+   "wick_trap_index": 0.2537,
+   "volume_consistency": 0.7939,
+   "hourly_volatility": 0.1723,
+   "survival_score": 29.5,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_VERIFIED"
+  },
+  {
+   "name": "MOONCAT / WBTC",
+   "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+   "volume_h24_usd": 4309390.86,
+   "reserve_usd": 60569.31,
+   "vlr_24h": 71.148,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 605.69,
+   "est_slippage_pct": {
+    "500": 1.624,
+    "2500": 7.626,
+    "10000": 24.823
+   },
+   "wick_trap_index": 0.2285,
+   "volume_consistency": 0.7135,
+   "hourly_volatility": 0.3976,
+   "survival_score": 28.4,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_VERIFIED"
+  },
+  {
+   "name": "BITPE / SOL",
+   "address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+   "volume_h24_usd": 2616431.62,
+   "reserve_usd": 86820.94,
+   "vlr_24h": 30.136,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 868.21,
+   "est_slippage_pct": {
+    "500": 1.139,
+    "2500": 5.445,
+    "10000": 18.723
+   },
+   "wick_trap_index": 0.3909,
+   "volume_consistency": 0.7938,
+   "hourly_volatility": 0.281,
+   "survival_score": 27.2,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "QEPE / WBTC",
+   "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "volume_h24_usd": 1908522.13,
+   "reserve_usd": 45539.03,
+   "vlr_24h": 41.91,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 455.39,
+   "est_slippage_pct": {
+    "500": 2.149,
+    "2500": 9.893,
+    "10000": 30.516
+   },
+   "wick_trap_index": 0.3085,
+   "volume_consistency": 0.7271,
+   "hourly_volatility": 0.2071,
+   "survival_score": 25.2,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_VERIFIED"
+  },
+  {
+   "name": "Poppy / SOL",
+   "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+   "volume_h24_usd": 1051474.16,
+   "reserve_usd": 52353.05,
+   "vlr_24h": 20.084,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 523.53,
+   "est_slippage_pct": {
+    "500": 1.874,
+    "2500": 8.718,
+    "10000": 27.642
+   },
+   "wick_trap_index": 0.3871,
+   "volume_consistency": 0.7208,
+   "hourly_volatility": 0.3175,
+   "survival_score": 23.8,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_UNVERIFIED"
+  },
+  {
+   "name": "bob / SOL",
+   "address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+   "volume_h24_usd": 2544957.33,
+   "reserve_usd": 23275.69,
+   "vlr_24h": 109.34,
+   "wash_alert": true,
+   "max_safe_clip_2pct_usd": 232.76,
+   "est_slippage_pct": {
+    "500": 4.119,
+    "2500": 17.683,
+    "10000": 46.215
+   },
+   "wick_trap_index": 0.3312,
+   "volume_consistency": 0.5963,
+   "hourly_volatility": 0.3013,
+   "survival_score": 19.6,
+   "label": "WASH_TRAP",
+   "rpc_status": "RPC_VERIFIED"
+  }
+ ],
+ "report_sha256": "eca3b0f50abb17c13fa3144dd4564a42955b315bf8018f732a59a616d34cde9b"
+}
